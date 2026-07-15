@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<style>
+    .body {
+        background-image: url("{% static 'heart.jpg' %}");
+        background-size: cover; /* Adjust as needed */
+        background-repeat: no-repeat; /* Adjust as needed */
+    }
+</style>
+<div class='body'>
+    <br><br><br><br><br><br><br>
+    <br>
+    <h5 style="margin-left:650px;margin-top;200px;margin-right:190px"><i>Heart disease prediction using machine learning leverages algorithms to analyze medical data and assess an individual's risk of developing cardiovascular issues. By utilizing datasets that include features such as age, sex, blood pressure, cholesterol levels, and lifestyle factors, various machine learning techniques—like logistic regression, decision trees, random forests, and neural networks—can be employed to identify patterns and correlations. The data undergoes preprocessing steps such as cleaning, normalization, and feature selection to enhance model performance. After training and testing the models, performance metrics like accuracy, precision, recall, and ROC-AUC are used to evaluate their effectiveness. These predictive models can aid healthcare professionals in making informed decisions for early intervention and personalized treatment plans, ultimately improving patient outcomes in cardiovascular health.</i></h5>
+<br><br><br>
+</div>
+{% endblock content %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+<section class="is-title-bar">
+  <div class="flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0">
+
+  </div>
+</section>
+  <section class="section main-section">
+    <div class="card has-table">
+      <div class="card-content">
+        <div id="plot"></div>
+      </div>
+    </div>
+  </section>
+  <script>
+    // Parse the plot JSON data passed from Flask
+    var plotData = {{ plot_json | safe }};
+
+    // Display the plot using Plotly
+    Plotly.plot('plot', plotData.data, plotData.layout);
+</script>
+{% endblock content %}
